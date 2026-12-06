@@ -1,0 +1,281 @@
+:root {
+  --bg: #FAF8F4;
+  --bg-alt: #EFECE6;
+  --text: #3A3632;
+  --muted: #6B6660;
+  --accent: #3A3632;
+  --hover: #8A7F72;
+  --cta: #3A3632;
+  --cta-text: #FAF8F4;
+  --border: #D8D4CC;
+  --header-bg: #FAF8F4;
+  --header-fg: #3A3632;
+  --focus: #8A7F72;
+  --max: 44rem;
+}
+
+[data-theme="grey"] {
+  --bg: #F7F7F6;
+  --bg-alt: #EAEAE8;
+  --text: #2B2B2B;
+  --muted: #5E5E5C;
+  --accent: #2B2B2B;
+  --hover: #7A7A78;
+  --cta: #2B2B2B;
+  --cta-text: #F7F7F6;
+  --border: #D3D3D0;
+  --header-bg: #F7F7F6;
+  --header-fg: #2B2B2B;
+  --focus: #5E5E5C;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 112.5%;
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.55;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--accent);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.15em;
+}
+
+a:hover {
+  color: var(--hover);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.75rem;
+  top: -3.5rem;
+  z-index: 100;
+  background: var(--cta);
+  color: var(--cta-text);
+  padding: 0.5rem 0.85rem;
+}
+
+.skip-link:focus {
+  top: 0.75rem;
+  color: var(--cta-text);
+}
+
+.site-header {
+  background: var(--header-bg);
+  color: var(--header-fg);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 0.85rem 1.25rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  color: var(--header-fg);
+  text-decoration: none;
+}
+
+.brand img {
+  width: 10.5rem;
+  height: auto;
+}
+
+.logo-grey {
+  display: none;
+}
+
+[data-theme="grey"] .logo-earthy {
+  display: none;
+}
+
+[data-theme="grey"] .logo-grey {
+  display: block;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin-left: auto;
+}
+
+.site-nav a {
+  color: var(--header-fg);
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  color: var(--header-fg);
+  border-bottom-color: var(--header-fg);
+}
+
+.site-nav a[aria-current="page"] {
+  border-bottom-color: var(--header-fg);
+  font-weight: 600;
+}
+
+.theme-toggle {
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--header-fg);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  opacity: 0.9;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 3.5rem;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.25rem;
+}
+
+.tagline {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 1.35rem;
+  line-height: 1.4;
+  margin: 0;
+  max-width: 28rem;
+  color: var(--text);
+}
+
+.opening {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.page-block h1 {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-weight: 700;
+  font-size: 2rem;
+  margin: 0 0 1rem;
+}
+
+.page-block .tagline {
+  text-align: left;
+  margin-bottom: 1.25rem;
+}
+
+.page-block p {
+  margin: 0 0 1rem;
+}
+
+.page-block p:last-child {
+  margin-bottom: 0;
+}
+
+.mockup {
+  margin: 1.5rem 0 0;
+  width: min(100%, 22rem);
+}
+
+.mockup img {
+  width: 100%;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.site-footer {
+  background: var(--bg-alt);
+  border-top: 1px solid var(--border);
+  color: var(--text);
+}
+
+.footer-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 2rem;
+}
+
+.footer-brand {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin: 0 0 0.35rem;
+}
+
+@media (max-width: 40rem) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .site-nav {
+    margin-left: 0;
+  }
+  .tagline {
+    font-size: 1.2rem;
+  }
+}
