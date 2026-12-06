@@ -16,7 +16,6 @@
     <div class="header-inner">
       <a class="brand" href="index.html">
         <img class="logo-earthy" src="assets/logo-charcoal.svg" width="199" height="45" alt="fullnope™">
-        <img class="logo-grey" src="assets/logo-graphite.svg" width="199" height="45" alt="fullnope™">
       </a>
       <nav class="site-nav" aria-label="Primary">
         <a href="index.html">Home</a>
@@ -24,7 +23,6 @@
         <a href="contact.html" aria-current="page">Contact</a>
         <a href="policies.html">Policies</a>
       </nav>
-      <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false">Use grey theme</button>
     </div>
   </header>
   <main id="main">
@@ -39,31 +37,5 @@
       <p><a href="mailto:cs@fullnope.com">cs@fullnope.com</a></p>
     </div>
   </footer>
-  <script>
-(function () {
-  var root = document.documentElement;
-  var btn = document.getElementById("theme-toggle");
-  if (!btn) return;
-  function apply(theme) {
-    if (theme === "grey") {
-      root.setAttribute("data-theme", "grey");
-      btn.setAttribute("aria-pressed", "true");
-      btn.textContent = "Use earthy theme";
-    } else {
-      root.removeAttribute("data-theme");
-      btn.setAttribute("aria-pressed", "false");
-      btn.textContent = "Use grey theme";
-    }
-  }
-  var saved = null;
-  try { saved = localStorage.getItem("fullnope-theme"); } catch (e) {}
-  apply(saved === "grey" ? "grey" : (root.getAttribute("data-theme") === "grey" ? "grey" : "earthy"));
-  btn.addEventListener("click", function () {
-    var next = root.getAttribute("data-theme") === "grey" ? "earthy" : "grey";
-    apply(next);
-    try { localStorage.setItem("fullnope-theme", next); } catch (e) {}
-  });
-})();
-</script>
 </body>
 </html>
