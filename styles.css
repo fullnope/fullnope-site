@@ -424,3 +424,10 @@ main {
   color: var(--muted);
   letter-spacing: 0.02em;
 }
+
+.tier-mockup-note {
+  margin: 0.9rem 0 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+  text-align: center;
+}
