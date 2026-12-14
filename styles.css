@@ -383,3 +383,44 @@ main {
     align-items: flex-start;
   }
 }
+
+/* Tier examples 2026-12-13: tier pill, caption and "Shown:" color under each Home photo */
+.tier-examples figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tier-examples figcaption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  flex: 1;
+  width: 100%;
+  margin-top: 0.75rem;
+  max-width: 100%;
+  text-align: center;
+}
+
+.tier-examples .pill {
+  margin-bottom: 0.15rem;
+}
+
+.tier-caption {
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.tier-note {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.tier-shown {
+  margin-top: auto;
+  padding-top: 0.2rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+}
