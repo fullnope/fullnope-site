@@ -12,4 +12,4 @@ A static site for fullnope.com. It is plain HTML and CSS, with no build step.
 - `styles.css`
 - `CNAME` — fullnope.com
 - `robots.txt`
-- `assets/` — wordmark, favicon, and product image
+- `assets/` — logo, favicon, and lifestyle product photos
